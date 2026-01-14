@@ -1,0 +1,22 @@
+html
+1. head
+2. p
+3. footer
+4. button
+5. form
+6. body
+7. h1
+8. script
+9. title
+10. link
+
+css
+1. text-align
+2. width
+3. lenght
+4. background-color
+5. list-style
+
+I used JavaScript to add interactivity to the navigation menu.
+
+I used Bootstrap to create a responsive layout and styled buttons.

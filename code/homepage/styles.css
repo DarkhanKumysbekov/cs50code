@@ -1,0 +1,54 @@
+*{
+    font-family: "gothic";
+}
+
+body{
+    width 80%
+    margin: auto;
+    background-color: black;
+    color: red;
+}
+
+@font-face {
+    font-family: "gothic";
+    src: url("./gothicum.ttf");
+}
+
+header{
+    text-align: center;
+
+}
+
+nav > ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    gap: 20px;
+
+}
+
+nav > ul > li > a {
+    text-decoration: none;
+}
+
+footer{
+    text-align: center;
+}
+
+.circle-photo{
+    border-radius: 50%;
+
+}
+
+.red text{
+    color: red;
+}
+
+.vlesu {
+    display: flex;
+    justify-content: space-around;
+    height: 550px;
+    width:500;
+    border-radius: 50%;
+}
